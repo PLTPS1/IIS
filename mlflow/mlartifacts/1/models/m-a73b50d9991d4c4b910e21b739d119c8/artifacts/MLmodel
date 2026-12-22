@@ -1,0 +1,41 @@
+artifact_path: mlflow-artifacts:/1/models/m-a73b50d9991d4c4b910e21b739d119c8/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.4
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.19.0
+model_id: m-a73b50d9991d4c4b910e21b739d119c8
+model_size_bytes: 5299875
+model_uuid: m-a73b50d9991d4c4b910e21b739d119c8
+prompts: null
+run_id: 30ae6a25d6ff44aaa7625755a3cedf0d
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "float", "name": "original_price", "required": true}, {"type":
+    "integer", "name": "Driven_kms", "required": true}, {"type": "integer", "name":
+    "age", "required": true}, {"type": "integer", "name": "annual_mileage", "required":
+    true}, {"type": "string", "name": "Car_Name", "required": true}, {"type": "string",
+    "name": "Fuel_Type", "required": true}, {"type": "string", "name": "Selling_type",
+    "required": true}, {"type": "string", "name": "Transmission", "required": true},
+    {"type": "string", "name": "type", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-22 11:12:47.554469'

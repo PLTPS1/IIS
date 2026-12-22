@@ -1,0 +1,9 @@
+original_price
+Driven_kms
+age
+annual_mileage
+Car_Name
+Fuel_Type
+Selling_type
+Transmission
+type

@@ -1,0 +1,17 @@
+num__original_price
+num__Driven_kms
+num__age
+num__annual_mileage
+cat__Car_Name
+cat__Fuel_Type
+cat__Selling_type
+cat__Transmission
+cat__type
+poly__original_price^2
+poly__original_price age
+poly__original_price Driven_kms
+poly__age^2
+poly__age Driven_kms
+poly__Driven_kms^2
+bins__age
+bins__Driven_kms

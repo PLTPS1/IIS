@@ -236,4 +236,5 @@ Run ID Production-модели: `[run_id]`
 
 # Лабораторная работа 3
 
-фыв
+'cd services/ml_service'
+'uvicorn main:app --reload'

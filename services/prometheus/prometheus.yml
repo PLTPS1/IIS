@@ -7,6 +7,9 @@ scrape_configs:
     metrics_path: /metrics
     scheme: http
 
+    convert_classic_histograms_to_nhcb: true
+    always_scrape_classic_histograms: true
+
     static_configs:
       - targets:
           - ml_service:8000

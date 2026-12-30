@@ -1,4 +1,4 @@
-from fastapi import FastAPI, Request, Response
+from fastapi import FastAPI, Request, Response, HTTPException
 from pydantic import BaseModel
 from api_handler import FastAPIHandler
 
@@ -103,3 +103,8 @@ def prediction(item_id: int, vehicle: Vehicle):
         "item_id": item_id,
         "predict": predict
     }
+
+# Тестовая генерация серверной ошибки
+@app.get("/test_error")
+def test_error():
+    raise HTTPException(status_code=500, detail="Test server error")

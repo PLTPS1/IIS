@@ -1,0 +1,27 @@
+http://localhost:9090/
+
+Для гистограммы на первой странице:
+prediction_price
+
+Для графиков:
+round(rate(http_requests_total[1m]) * 60)
+round(sum by (status) (increase(http_errors_total[1m])))
+
+Для генерации ошибок прямов терминале:
+5xx ошибки
+
+for i in {1..10}
+do
+    curl -s http://localhost:8000/test_error
+    sleep 2
+done
+
+4xx ошибки
+for i in {1..10}
+do
+    curl -s -X POST "http://localhost:8000/api/prediction?item_id=$i" \
+    -H "Content-Type: application/json" \
+    -d '{}'
+    sleep 2
+done
+
